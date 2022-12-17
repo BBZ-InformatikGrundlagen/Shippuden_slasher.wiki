@@ -4,7 +4,7 @@ Projektbeschreibung: Temperaturanzeige im Display mit Signalleuchte, Piepser und
 Muss:
 * Bei einer Temperatur über 26 Grad rote Led leuchtet und Ventilator läuft zur Abkühlung.
 * Bei einer Temperatur über 20 Grad und unter 26 Grad gelbe Led leuchtet.
-* Bei einer Temperatur über 10 Grad und unter 20 Grad grüne Led leuchtet.
+* Bei einer Temperatur unter 20 Grad grüne Led leuchtet.
 
 Wunschbeschreibung: Manuelle Einschaltung von Ventilator und Piepser über Knöpfe
 Wunsch:
