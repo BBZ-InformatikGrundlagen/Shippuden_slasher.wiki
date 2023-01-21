@@ -15,3 +15,6 @@ Wunsch:
 * Piepser ertönt bei Temperatur über 26 Grad.
 * Ventilator läuft bei einer Temperatur über 20 Grad.
 
+Zusätzliche Funktionen, die wir gemacht haben:
+Ventilator kann man mit dem A Button ebenfalls einschalten.
+Piepser kann man mit dem B Button ebenfalls einschalten.
